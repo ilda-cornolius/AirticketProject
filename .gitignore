@@ -1,0 +1,16 @@
+# Compiled class files
+bin/
+*.class
+
+# Eclipse
+.settings/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
